@@ -1,0 +1,9 @@
+Date,TransactionID,Description,Category,Department,Vendor,Amount,Currency,PaymentMethod
+15-01-2025,EXP-001,Office Rent - Jan,Rent,Facilities,PropertyMgmt,3500,USD,Bank Transfer
+16-01-2025,EXP-002,AWS Cloud Services,Software,IT,Amazon Web Services,850.5,USD,Credit Card
+17-01-2025,EXP-003,Client Lunch Meeting,Meals,Sales,Local Bistro,120,USD,Corporate Card
+18-01-2025,EXP-004,Office Supplies (Paper/Pens),Office Supplies,Administration,Staples,55.2,USD,Cash
+20-01-2025,EXP-005,Team Building Activity,HR,Human Resources,EscapeRoom Inc,450,USD,Corporate Card
+22-01-2025,EXP-006,LinkedIn Job Posting,Marketing,Marketing,LinkedIn,300,USD,Credit Card
+25-01-2025,EXP-007,Travel - Flight to NYC,Travel,Sales,Delta Airlines,650,USD,Corporate Card
+28-01-2025,EXP-008,Electricity Bill,Utilities,Facilities,CityPower,150.75,USD,Bank Transfer

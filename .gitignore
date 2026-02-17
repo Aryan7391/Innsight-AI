@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# Storage (IMPORTANT - do not push DB + vectors)
+storage/chroma_db/
+storage/document_registry.db
+
+# OS
+.DS_Store
+Thumbs.db
